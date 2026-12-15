@@ -1,0 +1,374 @@
+@charset "utf-8";
+/* ==========================================================================
+   base.css —— 木说 · 中国古建筑营造志
+   基础层：设计变量、重置、排版、宣纸肌理、通用组件（按钮 / 标签 / 分隔纹样）
+   作者：YG   说明：全站共用，所有子页面通过 <link> 引入
+   ========================================================================== */
+
+/* ---------- 1. 设计变量（中国传统色） ---------- */
+:root {
+  --paper: #f6efe1;
+  /* 宣纸底 */
+  --paper-2: #eee1c8;
+  /* 略深宣纸 */
+  --paper-3: #fffaf0;
+  /* 卡片纸色 */
+  --ink: #1c1a17;
+  /* 墨 */
+  --ink-2: #4a443c;
+  /* 淡墨 */
+  --ink-3: #7d7466;
+  /* 灰墨 */
+  --red: #a8322d;
+  /* 朱砂 */
+  --red-2: #8a2723;
+  /* 深朱 */
+  --dai: #33454a;
+  /* 黛青 */
+  --gold: #b8952f;
+  /* 描金 */
+  --jade: #6f8b6a;
+  /* 竹青 */
+
+  --f-kai: "STKaiti", "KaiTi", "Kaiti SC", "STSong", "SimSun", serif;
+  --f-song: "STSong", "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+  --f-hei: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+
+  --wrap: 1200px;
+  --radius: 3px;
+  --line: 1px solid rgba(28, 26, 23, .18);
+  --shadow-1: 0 2px 6px rgba(40, 30, 20, .08);
+  --shadow-2: 0 14px 30px -12px rgba(40, 30, 20, .35);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+}
+
+/* ---------- 2. 重置 ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  /* 统一盒子模型：宽度含内边距与边框 */
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+img,
+svg,
+video,
+audio {
+  display: block;
+  max-width: 100%;
+  /* 关键：允许 height 属性被 CSS 覆盖，避免 aspect-ratio 失效导致图片被拉高 */
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--red);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--red-2);
+}
+
+/* ---------- 3. 页面基底：宣纸 + 细微纤维 ---------- */
+body {
+  min-height: 100vh;
+  font-family: var(--f-song);
+  font-size: 17px;
+  line-height: 1.95;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    url("../images/paper.png"),
+    radial-gradient(circle at 12% 8%, rgba(184, 149, 47, .07), transparent 42%),
+    radial-gradient(circle at 88% 92%, rgba(51, 69, 74, .07), transparent 46%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-size: 180px 180px, cover, cover;
+  overflow-wrap: break-word;
+}
+
+/* ---------- 4. 标题与文本 ---------- */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--f-kai);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: .04em;
+}
+
+h1 {
+  font-size: clamp(30px, 4.6vw, 54px);
+}
+
+h2 {
+  font-size: clamp(24px, 2.9vw, 34px);
+}
+
+h3 {
+  font-size: 21px;
+}
+
+h4 {
+  font-size: 18px;
+}
+
+p+p {
+  margin-top: .9em;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+small {
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+::selection {
+  background: rgba(168, 50, 45, .18);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* ---------- 5. 布局工具 ---------- */
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: 28px;
+}
+
+.section {
+  padding-block: 76px;
+}
+
+.section--tight {
+  padding-block: 52px;
+}
+
+.section--paper2 {
+  background: linear-gradient(180deg, rgba(238, 225, 200, .55), rgba(238, 225, 200, .2));
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* 清浮动（浮动布局收尾） */
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ---------- 6. 章节标题（序号 + 竖线 + 说明） ---------- */
+.sec-head {
+  position: relative;
+  margin-bottom: 42px;
+  padding-left: 22px;
+}
+
+.sec-head::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .35em;
+  width: 4px;
+  height: 1.55em;
+  background: linear-gradient(180deg, var(--red), var(--gold));
+}
+
+.sec-head .sec-num {
+  display: block;
+  font-family: var(--f-hei);
+  font-size: 12px;
+  letter-spacing: .32em;
+  color: var(--red);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.sec-head h2 {
+  color: var(--ink);
+}
+
+.sec-head .sec-sub {
+  margin-top: 10px;
+  max-width: 62ch;
+  color: var(--ink-3);
+  font-size: 15.5px;
+}
+
+.sec-head--center {
+  padding-left: 0;
+  text-align: center;
+}
+
+.sec-head--center::before {
+  left: 50%;
+  top: -18px;
+  width: 42px;
+  height: 3px;
+  transform: translateX(-50%);
+}
+
+/* 纹样分隔线 */
+.ink-rule {
+  height: 22px;
+  margin-block: 26px;
+  background: url("../images/pattern-huiwen.svg") repeat-x center / 26px 26px;
+  opacity: .5;
+  border: 0;
+}
+
+/* ---------- 7. 按钮 ---------- */
+.btn {
+  --btn-bg: var(--red);
+  --btn-fg: var(--paper-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 26px;
+  font-family: var(--f-kai);
+  font-size: 17px;
+  letter-spacing: .12em;
+  color: var(--btn-fg);
+  background: var(--btn-bg);
+  border: 1px solid var(--red-2);
+  border-radius: var(--radius);
+  box-shadow: inset 0 0 0 3px rgba(246, 239, 225, .28);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease);
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: #fff;
+  background: var(--red-2);
+  transform: translateY(-2px);
+  box-shadow: inset 0 0 0 3px rgba(246, 239, 225, .35), 0 10px 22px -12px rgba(140, 38, 35, .9);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn--ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--ink);
+  border-color: rgba(28, 26, 23, .45);
+  box-shadow: none;
+}
+
+.btn--ghost:hover {
+  --btn-bg: rgba(28, 26, 23, .06);
+  color: var(--ink);
+  border-color: var(--red);
+  background: rgba(168, 50, 45, .07);
+}
+
+.btn--gold {
+  --btn-bg: var(--gold);
+  border-color: #9b7c22;
+}
+
+/* ---------- 8. 标签与元信息 ---------- */
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  font-family: var(--f-hei);
+  font-size: 12px;
+  letter-spacing: .14em;
+  color: var(--red);
+  background: rgba(168, 50, 45, .07);
+  border: 1px solid rgba(168, 50, 45, .35);
+  border-radius: 2px;
+}
+
+.meta {
+  font-family: var(--f-hei);
+  font-size: 13px;
+  letter-spacing: .1em;
+  color: var(--ink-3);
+}
+
+/* ---------- 9. 印章 ---------- */
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  font-family: var(--f-kai);
+  font-size: 19px;
+  line-height: 1;
+  color: var(--paper-3);
+  background: var(--red);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px rgba(246, 239, 225, .55);
+}
+
+/* ---------- 10. 无 JS 降级 ---------- */
+.no-js .js-only {
+  display: none;
+}
+
+/* ---------- 11. 打印样式 ---------- */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .site-header,
+  .to-top,
+  .hero__scroll {
+    display: none;
+  }
+}

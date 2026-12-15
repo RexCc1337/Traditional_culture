@@ -1,0 +1,177 @@
+{
+ "hero.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 245820,
+  "source": "https://cdn.pixabay.com/photo/2015/11/06/14/13/roof-1028269_1280.jpg",
+  "slug": "roof-1028269"
+ },
+ "dougong.jpg": {
+  "w": 1280,
+  "h": 848,
+  "bytes": 281002,
+  "source": "https://cdn.pixabay.com/photo/2016/03/31/09/20/tempera-1292320_1280.jpg",
+  "slug": "tempera-1292320"
+ },
+ "eave.jpg": {
+  "w": 1280,
+  "h": 855,
+  "bytes": 177408,
+  "source": "https://cdn.pixabay.com/photo/2018/12/08/17/49/pagoda-3863731_1280.jpg",
+  "slug": "pagoda-3863731"
+ },
+ "ridge.jpg": {
+  "w": 1280,
+  "h": 720,
+  "bytes": 105829,
+  "source": "https://cdn.pixabay.com/photo/2019/05/26/06/59/wall-4229668_1280.jpg",
+  "slug": "wall-4229668"
+ },
+ "beam.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 334383,
+  "source": "https://cdn.pixabay.com/photo/2025/09/11/06/16/architecture-9827472_1280.jpg",
+  "slug": "architecture-9827472"
+ },
+ "interior.jpg": {
+  "w": 1280,
+  "h": 1280,
+  "bytes": 361778,
+  "source": "https://cdn.pixabay.com/photo/2024/04/09/15/11/ai-generated-8686163_1280.png",
+  "slug": "ai-generated-8686163"
+ },
+ "columns.jpg": {
+  "w": 1280,
+  "h": 720,
+  "bytes": 140570,
+  "source": "https://cdn.pixabay.com/photo/2021/11/13/17/17/beijing-6791898_1280.jpg",
+  "slug": "beijing-6791898"
+ },
+ "stone.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 329730,
+  "source": "https://cdn.pixabay.com/photo/2019/03/25/20/17/kaohsiung-4081259_1280.jpg",
+  "slug": "kaohsiung-4081259"
+ },
+ "lattice.jpg": {
+  "w": 1280,
+  "h": 850,
+  "bytes": 252814,
+  "source": "https://cdn.pixabay.com/photo/2016/02/22/07/40/door-1214883_1280.jpg",
+  "slug": "door-1214883"
+ },
+ "roundwin.jpg": {
+  "w": 1280,
+  "h": 900,
+  "bytes": 126588,
+  "source": "https://cdn.pixabay.com/photo/2021/01/25/01/50/chinese-window-5947061_1280.jpg",
+  "slug": "chinese-window-5947061"
+ },
+ "lantern.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 161872,
+  "source": "https://cdn.pixabay.com/photo/2020/11/22/14/30/lanterns-5766754_1280.jpg",
+  "slug": "lanterns-5766754"
+ },
+ "pagoda.jpg": {
+  "w": 1280,
+  "h": 720,
+  "bytes": 296264,
+  "source": "https://cdn.pixabay.com/photo/2017/03/08/14/22/west-lake-2126888_1280.jpg",
+  "slug": "west-lake-2126888"
+ },
+ "bridge.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 134244,
+  "source": "https://cdn.pixabay.com/photo/2023/01/07/12/15/bridge-7703146_1280.jpg",
+  "slug": "bridge-7703146"
+ },
+ "village.jpg": {
+  "w": 1280,
+  "h": 640,
+  "bytes": 190528,
+  "source": "https://cdn.pixabay.com/photo/2024/04/17/10/02/ai-generated-8701853_1280.png",
+  "slug": "ai-generated-8701853"
+ },
+ "oldhouse.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 290801,
+  "source": "https://cdn.pixabay.com/photo/2022/02/10/05/43/ancient-town-7004632_1280.jpg",
+  "slug": "ancient-town-7004632"
+ },
+ "hall.jpg": {
+  "w": 1280,
+  "h": 850,
+  "bytes": 151041,
+  "source": "https://cdn.pixabay.com/photo/2016/12/15/05/54/peking-1908173_1280.jpg",
+  "slug": "peking-1908173"
+ },
+ "corner.jpg": {
+  "w": 1280,
+  "h": 720,
+  "bytes": 148879,
+  "source": "https://cdn.pixabay.com/photo/2022/11/05/16/16/forbidden-city-7572222_1280.jpg",
+  "slug": "forbidden-city-7572222"
+ },
+ "pavilion1.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 262172,
+  "source": "https://cdn.pixabay.com/photo/2020/08/11/13/05/temple-5479897_1280.jpg",
+  "slug": "temple-5479897"
+ },
+ "pavilion2.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 213848,
+  "source": "https://cdn.pixabay.com/photo/2020/03/02/22/52/china-4897149_1280.jpg",
+  "slug": "china-4897149"
+ },
+ "roofwater.jpg": {
+  "w": 1280,
+  "h": 854,
+  "bytes": 226904,
+  "source": "https://cdn.pixabay.com/photo/2019/07/25/07/49/beijing-4361969_1280.jpg",
+  "slug": "beijing-4361969"
+ },
+ "tiles.jpg": {
+  "w": 1280,
+  "h": 854,
+  "bytes": 243214,
+  "source": "https://cdn.pixabay.com/photo/2023/08/16/10/04/roof-8193787_1280.jpg",
+  "slug": "roof-8193787"
+ },
+ "rooftown.jpg": {
+  "w": 1280,
+  "h": 853,
+  "bytes": 372381,
+  "source": "https://cdn.pixabay.com/photo/2020/02/14/04/20/old-city-4847469_1280.jpg",
+  "slug": "old-city-4847469"
+ },
+ "tower.jpg": {
+  "w": 989,
+  "h": 1280,
+  "bytes": 216427,
+  "source": "https://cdn.pixabay.com/photo/2025/05/22/12/08/asakusa-temple-9615733_1280.jpg",
+  "slug": "asakusa-temple-9615733"
+ },
+ "garden.jpg": {
+  "w": 1280,
+  "h": 874,
+  "bytes": 218595,
+  "source": "https://cdn.pixabay.com/photo/2018/07/08/05/45/suzhou-3523334_1280.jpg",
+  "slug": "suzhou-3523334"
+ },
+ "wall.jpg": {
+  "w": 1280,
+  "h": 854,
+  "bytes": 203918,
+  "source": "https://cdn.pixabay.com/photo/2021/07/15/21/38/buddhist-temple-6469455_1280.jpg",
+  "slug": "buddhist-temple-6469455"
+ }
+}
