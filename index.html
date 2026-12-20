@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>木说 · 中国古建筑营造志｜一榫一卯间的千年智慧</title>
+  <meta name="description" content="木说 · 中国古建筑营造志：以斗拱、榫卯、屋顶形制与营造历史为线索，图解中国古建筑的结构智慧，附原创短片、古风配乐与参观留言。">
+  <meta name="keywords" content="中国古建筑,斗拱,榫卯,屋顶形制,营造法式,传统文化,木构">
+  <meta name="author" content="YG">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enhance.css">
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <!-- ==================== 页头 ==================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__seal" aria-hidden="true">木<br>说</span>
+        <span class="brand__text">
+          <span class="brand__cn">木说</span>
+          <span class="brand__en">Chinese Timber Architecture</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html" aria-current="page">首页</a></li>
+          <li><a href="structure.html">木构之骨</a></li>
+          <li><a href="roof.html">屋顶之韵</a></li>
+          <li><a href="timeline.html">营造千年</a></li>
+          <li><a href="visit.html">参观 · 留言</a></li>
+          <li><a href="jiangjie.html">讲解视频</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mini-audio" type="button" id="mini-audio" aria-pressed="false" title="播放或暂停古风配乐">
+          <span class="mini-audio__dot" aria-hidden="true"></span><span>听一曲</span>
+        </button>
+        <button class="icon-btn burger" type="button" id="burger" aria-expanded="false" aria-controls="site-nav"
+          aria-label="展开导航菜单">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ==================== 首屏 ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg">
+        <img src="images/hero.jpg" alt="紫禁城连绵的金色琉璃瓦屋顶" width="1280" height="853">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero__frame" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <span class="hero__side hero__side--l" aria-hidden="true">一榫一卯 · 千年营造</span>
+      <span class="hero__side hero__side--r" aria-hidden="true">Chinese Timber Architecture</span>
+
+      <div class="wrap hero__inner">
+        <p class="hero__eyebrow">中国传统建筑文化 · 数字图志</p>
+        <span class="hero__seal" aria-hidden="true">木</span>
+        <h1 id="hero-title"><span class="hero__char">木</span><span class="hero__char">说</span></h1>
+        <div class="hero__ornament" aria-hidden="true"><span></span><b></b><span></span></div>
+        <p class="hero__sub">一榫一卯间的千年智慧<br>中国古建筑营造志</p>
+
+        <div class="hero__meta" aria-label="站点关键词">
+          <span>斗拱</span><span>榫卯</span><span>举折</span><span>瓦作</span><span>彩画</span>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn" href="structure.html">走进木构之骨</a>
+          <a class="btn btn--ghost" href="#film">观看营造短片</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#preface" aria-label="向下浏览缘起">
+        <span>展卷</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- ==================== 引言 ==================== -->
+    <section class="section" id="preface" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="sec-head sec-head--center">
+          <span class="sec-num">Preface · 缘起</span>
+          <h2 id="intro-title">不用一钉，何以立千年</h2>
+        </div>
+
+        <blockquote class="quote">
+          <p>天有时，地有气，材有美，工有巧。合此四者，然后可以为良。</p>
+          <cite>《周礼 · 考工记》</cite>
+        </blockquote>
+
+        <div class="ink-rule" role="presentation"></div>
+
+        <p class="reveal">
+          中国古建筑以木为骨。柱与梁以榫卯相扣，斗拱层层出挑，把沉重而深远的屋檐稳稳托起；墙面只作围护，故有「墙倒屋不塌」之说。
+          北宋李诫编修的《营造法式》把这种经验写成制度：以「材」为模数，分八等，令匠作有法可依。
+          本网站以「斗拱—榫卯—屋顶—历史」四条线索，把木构逻辑拆开来看，再合起来看。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 三大看点 ==================== -->
+    <section class="section section--paper2" aria-labelledby="look-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">01 · 三个入口</span>
+          <h2 id="look-title">看结构、看屋顶、看联结</h2>
+          <p class="sec-sub">三处细节，足以读懂一座中国古建筑：它如何受力，如何示等级，如何被拼装起来。</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card__media">
+              <span class="card__index" aria-hidden="true">壹</span>
+              <span class="card__badge" aria-hidden="true">斗拱 · DOUGONG</span>
+              <img src="images/dougong.jpg" alt="彩绘斗拱与额枋细部" width="1280" height="848" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>斗拱：出檐的秘密</h3>
+              <p>方形的「斗」与弓形的「拱」层层叠叠，把屋面荷载一节节传到柱头。唐构斗拱硕大雄浑，明清斗拱趋于细密，结构之外更添装饰。</p>
+              <a class="card__link" href="structure.html">拆解五层铺作</a>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--d1">
+            <div class="card__media">
+              <span class="card__index" aria-hidden="true">贰</span>
+              <span class="card__badge" aria-hidden="true">屋顶 · ROOFLINE</span>
+              <img src="images/rooftown.jpg" alt="层层叠叠的传统屋面与脊线" width="1280" height="853" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>屋顶：等级的轮廓</h3>
+              <p>庑殿、歇山、悬山、硬山、攒尖，五种基本形制各有等级与用途。重檐与脊兽的数目，也是一套写在天空里的礼制语言。</p>
+              <a class="card__link" href="roof.html">比对五种屋顶</a>
+            </div>
+          </article>
+
+          <article class="card reveal reveal--d2">
+            <div class="card__media">
+              <span class="card__index" aria-hidden="true">叁</span>
+              <span class="card__badge" aria-hidden="true">榫卯 · SUNMAO</span>
+              <img src="images/interior.jpg" alt="木构廊庑内部，梁架与天花" width="1280" height="1280" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>榫卯：不用钉的联结</h3>
+              <p>凸为榫，凹为卯。燕尾榫抗拉，粽角榫转角，楔钉榫锁定圆弧构件——木与木彼此咬合，留出热胀冷缩的余量，也留出千年不倒的可能。</p>
+              <a class="card__link" href="structure.html#joints">认识六种榫卯</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 短片 ==================== -->
+    <section class="section" id="film" aria-labelledby="film-title">
+      <div class="wrap">
+        <div class="sec-head sec-head--center">
+          <span class="sec-num">02 · 短片</span>
+          <h2 id="film-title">《营造》· 一分钟的木构之旅</h2>
+          <p class="sec-sub">从檐角到瓦面，从夜色中的楼阁到白日的斗拱——把镜头交给木、瓦与光。</p>
+        </div>
+
+        <div class="video-shell reveal">
+          <video controls playsinline preload="none" poster="images/poster.jpg" width="1280" height="720" aria-label="中国古建筑营造短片">
+            <source src="video/craft.mp4" type="video/mp4">
+            你的浏览器不支持视频播放，可<a href="video/craft.mp4">下载短片</a>观看。
+          </video>
+        </div>
+
+        <div class="video-notes">
+          <span class="tag">实拍剪辑</span>
+          <span class="tag">1280 × 720</span>
+          <span class="tag">古风配乐</span>
+          <span class="tag">时长约 25 秒</span>
+        </div>
+
+        <div class="film-next reveal">
+          <div class="film-next__text">
+            <span class="film-next__kicker">完整导览 · 02:49</span>
+            <h3>还想把整个网站看一遍？</h3>
+            <p>从首页到素材来源，跟随 2 分 49 秒的讲解实录，把四个内容页与主要交互一次走完。</p>
+          </div>
+          <a class="btn" href="jiangjie.html">观看讲解视频 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 数据条 ==================== -->
+    <section class="section section--tight section--paper2" aria-labelledby="data-title">
+      <div class="wrap">
+        <h2 id="data-title" class="sr-only">关键数据</h2>
+        <div class="stats">
+          <div class="stat reveal">
+            <div class="stat__num" data-count="4">4<em>座</em></div>
+            <div class="stat__label">现存唐代木构建筑</div>
+          </div>
+          <div class="stat reveal reveal--d1">
+            <div class="stat__num" data-count="67.31">67.31<em>米</em></div>
+            <div class="stat__label">应县木塔通高</div>
+          </div>
+          <div class="stat reveal reveal--d2">
+            <div class="stat__num" data-count="54">54<em>种</em></div>
+            <div class="stat__label">应县木塔斗拱形制</div>
+          </div>
+          <div class="stat reveal reveal--d3">
+            <div class="stat__num" data-count="1103">1103<em>年</em></div>
+            <div class="stat__label">《营造法式》颁行</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 榫卯特写（浮动布局） ==================== -->
+    <section class="section" aria-labelledby="joint-title">
+      <div class="wrap joinery">
+        <figure class="joinery__figure reveal">
+          <img src="images/beam.jpg" alt="木构建筑内部的梁架与藻井" width="1280" height="853" loading="lazy">
+          <figcaption>梁架与藻井：木与木的层层咬合（示意图）</figcaption>
+        </figure>
+
+        <div class="sec-head">
+          <span class="sec-num">03 · 榫卯</span>
+          <h2 id="joint-title">凸为榫，凹为卯</h2>
+        </div>
+
+        <p>
+          河姆渡遗址出土的木构件上，已经出现清晰的燕尾榫与销钉孔，距今约七千年。工匠把一根木料的端头削成凸出的「榫」，
+          在另一根上凿出相配的「卯」，两者咬合，不借一钉一铆。这种联结既传力，又容许木材在干湿变化中轻微伸缩，
+          因此中国木构能在数百年乃至千年的地震、风雨中保持整体的柔韧。
+        </p>
+
+        <ul class="dot-list">
+          <li>榫卯不是「粘死」的刚性连接，而以摩擦与咬合传递荷载，节点可微动，能卸掉地震能量。</li>
+          <li>宋《营造法式》以「材分」定尺寸，《工程做法则例》以「斗口」定模数，构件因此可以预制、编号、现场拼装。</li>
+          <li>墙面只作围护、不承重，柱网独立——「墙倒屋不塌」正是木构框架体系的结果。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 音频 ==================== -->
+    <section class="section section--tight" aria-labelledby="audio-title">
+      <div class="wrap">
+        <h2 id="audio-title" class="sr-only">古风配乐试听</h2>
+        <div class="listen reveal">
+          <div class="listen__label">
+            <button class="play-toggle" type="button" id="play-main" aria-pressed="false" aria-label="播放背景音乐">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 1.5v13l11-6.5z" />
+              </svg>
+            </button>
+            <div>
+              <strong>营造 · 古风配乐</strong>
+              <small>鼠标轻点，给浏览加一点木与弦的声音</small>
+            </div>
+          </div>
+          <span class="listen__wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <audio id="bgm" src="audio/bgm.mp3" preload="none" controls loop></audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 导览 ==================== -->
+    <section class="section section--paper2" aria-labelledby="guide-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">04 · 导览</span>
+          <h2 id="guide-title">继续往深处走</h2>
+          <p class="sec-sub">四个页面，从构造到历史，从形制到现场。</p>
+        </div>
+
+        <div class="entry-grid">
+          <a class="entry reveal" href="structure.html">
+            <span class="entry__num" aria-hidden="true">一</span>
+            <span class="entry__text">
+              <h3>木构之骨</h3>
+              <p>斗拱五层拆解 · 榫卯六讲 · 营造七步</p>
+            </span>
+          </a>
+          <a class="entry reveal reveal--d1" href="roof.html">
+            <span class="entry__num" aria-hidden="true">二</span>
+            <span class="entry__text">
+              <h3>屋顶之韵</h3>
+              <p>五种屋顶形制 · 脊兽与瓦作 · 辨识小测</p>
+            </span>
+          </a>
+          <a class="entry reveal reveal--d2" href="timeline.html">
+            <span class="entry__num" aria-hidden="true">三</span>
+            <span class="entry__text">
+              <h3>营造千年</h3>
+              <p>十段时间线 · 唐宋对照 · 名作卡片</p>
+            </span>
+          </a>
+          <a class="entry reveal reveal--d3" href="visit.html">
+            <span class="entry__num" aria-hidden="true">四</span>
+            <span class="entry__text">
+              <h3>参观 · 留言</h3>
+              <p>三条参观路线 · 留言表单 · 制作团队</p>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand__seal" aria-hidden="true">木<br>说</span>
+          <span class="brand__text">
+            <span class="brand__cn">木说</span>
+            <span class="brand__en">Chinese Timber Architecture</span>
+          </span>
+        </div>
+        <p>以「一榫一卯」为线索，用图解、实景与短片，把中国古建筑的营造逻辑讲清楚，供传统文化教学与推广使用。</p>
+        <p class="meta" style="color:rgba(246,239,225,.45);margin-top:10px">最近更新：2026 年 12 月</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="页脚导航">
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="structure.html">木构之骨</a></li>
+          <li><a href="roof.html">屋顶之韵</a></li>
+          <li><a href="timeline.html">营造千年</a></li>
+          <li><a href="visit.html">参观 · 留言</a></li>
+          <li><a href="jiangjie.html">讲解视频</a></li>
+          <li><a href="visit.html#sources">素材来源</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>制作与联系</h3>
+        <ul style="list-style:none">
+          <li><span class="k">制作人员</span><span>YG · 内容策划 / 视觉设计 / 前端实现</span></li>
+          <li><span class="k">指导教师</span><span>[待填写]</span></li>
+          <li><span class="k">班级</span><span>2026计算机科学与技术17班(专升本)</span></li>
+          <li><span class="k">邮箱</span><a href="mailto:mushuo@example.com">mushuo@example.com</a></li>
+          <li><span class="k">电话</span><a href="tel:+8613800000000">138-0000-0000</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <small>© <span id="copy-year">2026</span> 木说 · 中国古建筑营造志 · 保留所有权利</small>
+      <small>图片与视听素材取自 Pixabay / Mixkit 免费授权 · 图解与纹样为本站原创绘制 · 仅作教学演示</small>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" id="to-top" aria-label="返回页面顶部">
+    <svg viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M8 1 1 9h4v6h6V9h4z" />
+    </svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>

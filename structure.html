@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>木构之骨｜斗拱、榫卯与营造七步 · 木说</title>
+  <meta name="description" content="拆解中国古建筑的木构体系：斗拱五层铺作交互图解、六种榫卯、营造七步与《营造法式》术语对照表。">
+  <meta name="author" content="YG">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enhance.css">
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <!-- ==================== 页头 ==================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__seal" aria-hidden="true">木<br>说</span>
+        <span class="brand__text">
+          <span class="brand__cn">木说</span>
+          <span class="brand__en">Chinese Timber Architecture</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="structure.html" aria-current="page">木构之骨</a></li>
+          <li><a href="roof.html">屋顶之韵</a></li>
+          <li><a href="timeline.html">营造千年</a></li>
+          <li><a href="visit.html">参观 · 留言</a></li>
+          <li><a href="jiangjie.html">讲解视频</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mini-audio" type="button" id="mini-audio" aria-pressed="false" title="播放或暂停古风配乐">
+          <span class="mini-audio__dot" aria-hidden="true"></span><span>听一曲</span>
+        </button>
+        <button class="icon-btn burger" type="button" id="burger" aria-expanded="false" aria-controls="site-nav"
+          aria-label="展开导航菜单">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M1 3h14v2H1zM1 7h14v2H1zM1 11h14v2H1z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ==================== 页面头部 ==================== -->
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="images/dougong.jpg" alt="彩绘斗拱与额枋" width="1280" height="848">
+      </div>
+      <div class="page-hero__veil" aria-hidden="true"></div>
+      <div class="wrap page-hero__inner">
+        <div class="page-hero__content">
+          <p class="page-hero__kicker">卷一 · STRUCTURE · 木构之骨</p>
+          <nav class="breadcrumb" aria-label="面包屑导航">
+            <ol>
+              <li><a href="index.html">首页</a></li>
+              <li>木构之骨</li>
+            </ol>
+          </nav>
+          <h1>木构之骨</h1>
+          <p>柱为骨、斗拱为关节、榫卯为筋络。这一页把中国古建筑的受力体系拆开来，一层一层看。</p>
+        </div>
+        <div class="page-hero__mark" aria-hidden="true"><span>骨</span><small>卷一</small></div>
+      </div>
+    </section>
+
+    <!-- ==================== 木构三件事 ==================== -->
+    <section class="section" aria-labelledby="frame-title">
+      <div class="wrap split">
+        <div class="split__text">
+          <div class="sec-head">
+            <span class="sec-num">01 · 框架</span>
+            <h2 id="frame-title">柱网撑起空间，墙只作围护</h2>
+          </div>
+          <p>
+            中国古建筑的主体是一副木框架：柱按「间」排列成网，柱头以阑额、普拍枋横向联系，往上叠斗拱、架梁栿、铺椽望、覆瓦。
+            墙体填在柱间，只负责分隔与保温，不承担屋面荷载，所以地震中「墙倒」而「屋不塌」。
+          </p>
+          <p>
+            这套体系还有两个容易被忽略的巧思：柱身并非笔直竖立，而是向外微微倾斜，称为<b>侧脚</b>；
+            同一列柱子由中间向两端逐次加高，称为<b>生起</b>。两者令构架重心向内收拢、檐口形成优美的曲线，
+            也让整座建筑在视觉上更舒展。
+          </p>
+          <ul class="dot-list">
+            <li><b>柱</b>：承重主材，柱径与柱高之比决定建筑的雄浑或轻巧。</li>
+            <li><b>阑额 / 普拍枋</b>：柱头的横向联系构件，把一排柱子连成整体。</li>
+            <li><b>梁栿 / 椽望</b>：梁架承担屋面重量，椽与望板铺出屋面坡度。</li>
+          </ul>
+        </div>
+
+        <figure class="split__media figure reveal">
+          <img src="images/columns.jpg" alt="红柱与梁枋组成的柱列" width="1280" height="720" loading="lazy">
+          <figcaption>柱列与额枋：一间一间的空间秩序（实景示意）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 斗拱交互 ==================== -->
+    <section class="section section--paper2" aria-labelledby="dg-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">02 · 交互图解</span>
+          <h2 id="dg-title">一朵斗拱，五层铺作</h2>
+          <p class="sec-sub">点击右侧任意一层（或直接点击图中构件），逐层理解它如何把屋檐的重量传回柱头。图为原创绘制的示意剖面，非严格比例。</p>
+        </div>
+
+        <div class="dg-layout">
+          <figure class="dg-figure reveal">
+            <svg class="dg-svg" viewBox="0 0 660 600" role="group" aria-label="斗拱五层剖面示意图，可点击分层查看" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="dgBg" cx="50%" cy="42%" r="72%">
+                <stop offset="0" stop-color="#fffaf0"/>
+                <stop offset="1" stop-color="#efe2ca"/>
+              </radialGradient>
+              <linearGradient id="dgA" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f8d9aa"/>
+                <stop offset="1" stop-color="#dba56a"/>
+              </linearGradient>
+              <linearGradient id="dgB" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#efbc86"/>
+                <stop offset="1" stop-color="#c98d56"/>
+              </linearGradient>
+              <linearGradient id="dgC" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e4a171"/>
+                <stop offset="1" stop-color="#bf6a4b"/>
+              </linearGradient>
+              <linearGradient id="dgD" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f7d6a1"/>
+                <stop offset="1" stop-color="#dbaa70"/>
+              </linearGradient>
+              <linearGradient id="dgE" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e7c18e"/>
+                <stop offset=".5" stop-color="#f3d6a9"/>
+                <stop offset="1" stop-color="#cfa06a"/>
+              </linearGradient>
+              <pattern id="dgGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+                <path d="M30 0H0V30" fill="none" stroke="#b8952f" stroke-width=".5" opacity=".2"/>
+              </pattern>
+              <filter id="dgShadow" x="-20%" y="-30%" width="140%" height="170%">
+                <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#5a3a1e" flood-opacity=".22"/>
+              </filter>
+            </defs>
+            <rect width="660" height="600" fill="url(#dgBg)"/>
+            <rect x="24" y="24" width="612" height="552" fill="url(#dgGrid)"/>
+            <rect x="24.5" y="24.5" width="611" height="551" fill="none" stroke="#b8952f" stroke-width="1" opacity=".45"/>
+            <rect x="33" y="33" width="594" height="534" fill="none" stroke="#b8952f" stroke-width=".7" opacity=".28"/>
+            <circle cx="24" cy="24" r="3" fill="#b8952f" opacity=".7"/>
+            <circle cx="636" cy="24" r="3" fill="#b8952f" opacity=".7"/>
+            <circle cx="24" cy="576" r="3" fill="#b8952f" opacity=".7"/>
+            <circle cx="636" cy="576" r="3" fill="#b8952f" opacity=".7"/>
+            <text x="52" y="62" font-family="KaiTi, STKaiti, serif" font-size="19" letter-spacing="2" fill="#3c2f24">五层铺作 · 分层示意</text>
+            <line x1="52" y1="73" x2="112" y2="73" stroke="#b8952f" stroke-width="1.6"/>
+            <text x="608" y="60" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-size="10" letter-spacing="2" fill="#9a8556">DOUGONG · SECTION</text>
+            <line x1="74" y1="94" x2="586" y2="94" stroke="#1c1a17" stroke-width="1.4" stroke-dasharray="8 6" opacity=".32"/>
+            <path d="M74,89 V99 M586,89 V99" stroke="#1c1a17" stroke-width="1.4" opacity=".32"/>
+
+            <g id="dg-layer-5" class="dg" data-layer="5">
+              <title>令拱与耍头</title>
+              <g filter="url(#dgShadow)">
+                <path d="M198,156 Q330,112 462,156 L462,174 Q330,132 198,174 Z" fill="url(#dgA)" stroke="#5b3a24" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M212,158 Q330,122 448,158" fill="none" stroke="#fff3db" stroke-width="1.6" opacity=".55"/>
+                <path d="M226,165 Q330,136 434,165" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".35"/>
+                <rect x="300" y="114" width="60" height="20" rx="2" fill="url(#dgB)" stroke="#5b3a24" stroke-width="2"/>
+                <line x1="306" y1="119" x2="354" y2="119" stroke="#fff3db" stroke-width="1.2" opacity=".5"/>
+                <path d="M198,160 Q180,146 168,160" fill="none" stroke="#b9543d" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M462,160 Q480,146 492,160" fill="none" stroke="#b9543d" stroke-width="2.6" stroke-linecap="round"/>
+              </g>
+              <path d="M466,156 L494,144" fill="none" stroke="#a8322d" stroke-width="1.1" opacity=".55"/>
+              <rect x="496" y="130" width="26" height="20" rx="10" fill="#a8322d"/>
+              <text x="509" y="144" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#fffaf0">05</text>
+              <text x="530" y="145" font-family="KaiTi, STKaiti, serif" font-size="14" letter-spacing="1" fill="#3c2f24">令拱 · 耍头</text>
+            </g>
+
+            <g id="dg-layer-4" class="dg" data-layer="4">
+              <title>下昂</title>
+              <g filter="url(#dgShadow)">
+                <path d="M240,262 L430,214 L440,238 L250,286 Z" fill="url(#dgB)" stroke="#5b3a24" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M430,214 L464,206 L466,230 L440,238 Z" fill="#b9543d" stroke="#5b3a24" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M254,266 L425,221" fill="none" stroke="#fff3db" stroke-width="1.5" opacity=".55"/>
+                <path d="M262,275 L430,232" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".35"/>
+                <circle cx="449" cy="221" r="3.4" fill="#f6dcae" opacity=".85"/>
+              </g>
+              <path d="M150,254 L244,274" fill="none" stroke="#a8322d" stroke-width="1.1" opacity=".5"/>
+              <rect x="44" y="244" width="26" height="20" rx="10" fill="#a8322d"/>
+              <text x="57" y="258" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#fffaf0">04</text>
+              <text x="78" y="259" font-family="KaiTi, STKaiti, serif" font-size="14" letter-spacing="1" fill="#3c2f24">下昂</text>
+              <text x="44" y="288" font-family="Microsoft YaHei, sans-serif" font-size="10.5" letter-spacing="1" fill="#8a7a66">斜出挑檐 · 杠杆之力</text>
+            </g>
+
+            <g id="dg-layer-3" class="dg" data-layer="3">
+              <title>华拱与横拱</title>
+              <g filter="url(#dgShadow)">
+                <circle cx="174" cy="362" r="10" fill="url(#dgD)" stroke="#5b3a24" stroke-width="2"/>
+                <circle cx="486" cy="362" r="10" fill="url(#dgD)" stroke="#5b3a24" stroke-width="2"/>
+                <path d="M188,350 Q330,306 472,350 L472,374 Q330,332 188,374 Z" fill="url(#dgC)" stroke="#5b3a24" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M204,352 Q330,316 456,352" fill="none" stroke="#ffe2bf" stroke-width="1.6" opacity=".55"/>
+                <path d="M218,361 Q330,330 442,361" fill="none" stroke="#7a3a28" stroke-width="1" opacity=".35"/>
+                <rect x="222" y="326" width="46" height="18" rx="2" fill="url(#dgA)" stroke="#5b3a24" stroke-width="2"/>
+                <rect x="392" y="326" width="46" height="18" rx="2" fill="url(#dgA)" stroke="#5b3a24" stroke-width="2"/>
+                <line x1="228" y1="331" x2="262" y2="331" stroke="#fff3db" stroke-width="1.2" opacity=".55"/>
+                <line x1="398" y1="331" x2="432" y2="331" stroke="#fff3db" stroke-width="1.2" opacity=".55"/>
+                <circle cx="174" cy="362" r="3.4" fill="#b9543d" opacity=".7"/>
+                <circle cx="486" cy="362" r="3.4" fill="#b9543d" opacity=".7"/>
+              </g>
+              <path d="M478,356 L496,342" fill="none" stroke="#a8322d" stroke-width="1.1" opacity=".55"/>
+              <rect x="498" y="328" width="26" height="20" rx="10" fill="#a8322d"/>
+              <text x="511" y="342" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#fffaf0">03</text>
+              <text x="532" y="343" font-family="KaiTi, STKaiti, serif" font-size="14" letter-spacing="1" fill="#3c2f24">华拱 · 横拱</text>
+            </g>
+
+            <g id="dg-layer-2" class="dg" data-layer="2">
+              <title>栌斗</title>
+              <g filter="url(#dgShadow)">
+                <path d="M274,438 L300,384 H360 L386,438 Z" fill="url(#dgC)" stroke="#5b3a24" stroke-width="2.4" stroke-linejoin="round"/>
+                <rect x="290" y="372" width="80" height="17" rx="3" fill="url(#dgD)" stroke="#5b3a24" stroke-width="2"/>
+                <line x1="297" y1="377" x2="362" y2="377" stroke="#fff3db" stroke-width="1.3" opacity=".55"/>
+                <path d="M300,428 Q330,416 360,428" fill="none" stroke="#7a3a28" stroke-width="1.3" opacity=".45"/>
+                <line x1="318" y1="392" x2="330" y2="434" stroke="#ffe2bf" stroke-width="1.2" opacity=".4"/>
+                <line x1="345" y1="392" x2="333" y2="434" stroke="#7a3a28" stroke-width="1" opacity=".3"/>
+              </g>
+              <path d="M132,410 L288,408" fill="none" stroke="#a8322d" stroke-width="1.1" opacity=".5"/>
+              <rect x="44" y="398" width="26" height="20" rx="10" fill="#a8322d"/>
+              <text x="57" y="412" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#fffaf0">02</text>
+              <text x="78" y="413" font-family="KaiTi, STKaiti, serif" font-size="14" letter-spacing="1" fill="#3c2f24">栌斗</text>
+              <text x="44" y="442" font-family="Microsoft YaHei, sans-serif" font-size="10.5" letter-spacing="1" fill="#8a7a66">一朵斗拱的承力底座</text>
+            </g>
+
+            <g id="dg-layer-1" class="dg" data-layer="1">
+              <title>柱头与普拍枋</title>
+              <g filter="url(#dgShadow)">
+                <rect x="302" y="498" width="56" height="82" rx="2" fill="url(#dgE)" stroke="#5b3a24" stroke-width="2.2"/>
+                <path d="M316,504 V574 M330,502 V578 M344,504 V574" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".3"/>
+                <rect x="230" y="474" width="200" height="24" rx="3" fill="url(#dgA)" stroke="#5b3a24" stroke-width="2.4"/>
+                <line x1="240" y1="481" x2="420" y2="481" stroke="#fff3db" stroke-width="1.5" opacity=".55"/>
+                <line x1="240" y1="491" x2="420" y2="491" stroke="#8a5a32" stroke-width="1" opacity=".3"/>
+              </g>
+              <line x1="230" y1="514" x2="430" y2="514" stroke="#a8322d" stroke-width="1.2" stroke-dasharray="6 5" opacity=".38"/>
+              <path d="M432,488 L496,488" fill="none" stroke="#a8322d" stroke-width="1.1" opacity=".55"/>
+              <rect x="498" y="476" width="26" height="20" rx="10" fill="#a8322d"/>
+              <text x="511" y="490" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#fffaf0">01</text>
+              <text x="530" y="491" font-family="KaiTi, STKaiti, serif" font-size="14" letter-spacing="1" fill="#3c2f24">柱头 · 普拍枋</text>
+            </g>
+            </svg>
+            <figcaption>斗拱五层拆解示意：由下至上为柱头、栌斗、华拱、下昂、令拱（示意剖面，非严格比例）</figcaption>
+          </figure>
+
+          <div>
+            <ul class="dg-list" id="dg-list">
+              <li>
+                <button type="button" data-layer="1" aria-pressed="false">
+                  <span class="dg-no">01</span><span class="dg-name">柱头 · 普拍枋</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-layer="2" aria-pressed="false">
+                  <span class="dg-no">02</span><span class="dg-name">栌斗</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-layer="3" aria-pressed="false">
+                  <span class="dg-no">03</span><span class="dg-name">华拱 · 横拱</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-layer="4" aria-pressed="false">
+                  <span class="dg-no">04</span><span class="dg-name">下昂</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-layer="5" aria-pressed="false">
+                  <span class="dg-no">05</span><span class="dg-name">令拱 · 耍头</span>
+                </button>
+              </li>
+            </ul>
+            <div class="dg-caption-box">
+              <div class="dg-caption__meta" aria-hidden="true"><span id="dg-step">03 / 05</span><span class="dg-caption__label">构件解说</span></div>
+              <p class="dg-caption" id="dg-caption" aria-live="polite">
+                斗拱是中国木构建筑特有的传力构件。唐代斗拱硕大、出檐深远，宋《营造法式》把它规范化，明清则趋于细密精巧。
+                请点击上方任一层，查看该层的作用。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 榫卯六讲 ==================== -->
+    <section class="section" id="joints" aria-labelledby="joints-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">03 · 六讲</span>
+          <h2 id="joints-title">六种榫卯，六种咬合</h2>
+          <p class="sec-sub">榫卯的形制极多，下面六种最具代表性：有的抗拉，有的转角，有的用来锁定弧形构件。</p>
+        </div>
+
+        <div class="joint-grid">
+          <article class="joint reveal">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j1a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#edc891"/><stop offset="1" stop-color="#d49b62"/></linearGradient>
+                  <linearGradient id="j1b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e0b7"/><stop offset="1" stop-color="#e7bf8c"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="112" rx="128" ry="8" fill="#7a4a24" opacity=".12"/>
+                <g class="piece-move piece-move--x">
+                  <path d="M24,38 H148 V56 L190,42 V98 L148,84 V102 H24 Q18,102 18,96 V44 Q18,38 24,38 Z" fill="url(#j1a)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M36,56 Q62,52 88,57 T134,56" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".4"/>
+                  <path d="M32,82 Q64,78 96,83 T140,82" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".33"/>
+                  <path d="M152,60 L185,47" fill="none" stroke="#fff3db" stroke-width="1.4" opacity=".5"/>
+                </g>
+                <g class="piece-move piece-move--x2">
+                  <path d="M222,38 H300 Q306,38 306,44 V96 Q306,102 300,102 H222 V98 L260,84 V56 L222,42 Z" fill="url(#j1b)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M230,51 H286 M230,91 H286" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".33"/>
+                  <path d="M263,61 V79" fill="none" stroke="#a8322d" stroke-width="1.6" opacity=".55"/>
+                </g>
+                <path d="M194,70 H214" fill="none" stroke="#a8322d" stroke-width="1.6" stroke-dasharray="3 4"/>
+                <path d="M214,65 L223,70 L214,75 Z" fill="#a8322d"/>
+              </svg>
+            </div>
+            <h4>燕尾榫</h4>
+            <p>榫头端部宽、根部窄，形如燕尾。受拉时越拉越紧，多用于板材拼合与箱柜转角，是「抗拔」最强的榫之一。</p>
+            <span class="tag">抗拉</span>
+          </article>
+
+          <article class="joint reveal reveal--d1">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j2a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9e2bb"/><stop offset="1" stop-color="#eac995"/></linearGradient>
+                  <linearGradient id="j2b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5b782"/><stop offset="1" stop-color="#cc935c"/></linearGradient>
+                  <linearGradient id="j2c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cf9962"/><stop offset="1" stop-color="#ae7041"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="126" rx="88" ry="8" fill="#7a4a24" opacity=".14"/>
+                <g class="piece-move piece-move--up">
+                  <path d="M160,18 L224,44 L160,70 L96,44 Z" fill="url(#j2a)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M96,44 L160,70 V128 L96,102 Z" fill="url(#j2b)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M160,70 L224,44 V102 L160,128 Z" fill="url(#j2c)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M126,30 Q160,24 194,38" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".32"/>
+                  <path d="M128,41 Q156,34 180,42" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".22"/>
+                  <path d="M112,56 V100 M124,64 V108 M136,72 V115" fill="none" stroke="#fff3db" stroke-width="1.1" opacity=".36"/>
+                  <path d="M184,74 V118 M196,68 V112 M208,62 V106" fill="none" stroke="#5a2f18" stroke-width="1.1" opacity=".25"/>
+                  <path d="M96,44 L160,70 L224,44" fill="none" stroke="#a8322d" stroke-width="1.4" opacity=".58"/>
+                  <path d="M160,70 V128" fill="none" stroke="#a8322d" stroke-width="1.4" opacity=".48"/>
+                  <circle cx="160" cy="70" r="3.6" fill="#a8322d"/>
+                  <circle cx="160" cy="70" r="1.4" fill="#f6e2ad"/>
+                </g>
+              </svg>
+            </div>
+            <h4>粽角榫</h4>
+            <p>三根构件在角部相交，榫卯各让一半，外观如粽子三角，四平八稳，常见于桌案、柜架的角部结合。</p>
+            <span class="tag">转角</span>
+          </article>
+
+          <article class="joint reveal reveal--d2">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j3top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98f58"/><stop offset="1" stop-color="#a96a3b"/></linearGradient>
+                  <linearGradient id="j3leg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d39c66"/><stop offset=".5" stop-color="#e4b883"/><stop offset="1" stop-color="#c48a54"/></linearGradient>
+                  <linearGradient id="j3arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d5a5"/><stop offset="1" stop-color="#dca76e"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="130" rx="136" ry="7" fill="#7a4a24" opacity=".1"/>
+                <path d="M132,130 V78 L150,46 H170 L188,78 V130 Z" fill="url(#j3leg)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M146,84 V122 M160,60 V122 M174,84 V122" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".3"/>
+                <g class="piece-move piece-move--x2">
+                  <path d="M34,44 H132 V66 L156,92 V104 H122 L104,76 H34 Z" fill="url(#j3arm)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M48,55 H94 M46,65 H98 M116,76 L140,98" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".32"/>
+                  <path d="M132,66 L156,92" fill="none" stroke="#a8322d" stroke-width="1.7" opacity=".62"/>
+                </g>
+                <g class="piece-move piece-move--x">
+                  <path d="M286,44 H188 V66 L164,92 V104 H198 L216,76 H286 Z" fill="url(#j3arm)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M226,55 H272 M222,65 H274 M180,76 L204,98" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".32"/>
+                  <path d="M188,66 L164,92" fill="none" stroke="#a8322d" stroke-width="1.7" opacity=".62"/>
+                </g>
+                <rect x="44" y="18" width="232" height="20" rx="3" fill="url(#j3top)" stroke="#6b4026" stroke-width="2"/>
+                <path d="M56,24 H228" fill="none" stroke="#fff3db" stroke-width="1.2" opacity=".4"/>
+                <circle cx="160" cy="80" r="3" fill="#a8322d" opacity=".72"/>
+              </svg>
+            </div>
+            <h4>抱肩榫</h4>
+            <p>腿足上端出榫，牙板以肩部斜面包裹腿足，束腰、牙条与腿足三者互抱，是明清家具中最见功力的节点。</p>
+            <span class="tag">互抱</span>
+          </article>
+
+          <article class="joint reveal">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j4a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dba670"/><stop offset="1" stop-color="#bd834f"/></linearGradient>
+                  <linearGradient id="j4b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ddb2"/><stop offset="1" stop-color="#e2b67f"/></linearGradient>
+                  <linearGradient id="j4c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c88b55"/><stop offset="1" stop-color="#a8683a"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="128" rx="104" ry="7" fill="#7a4a24" opacity=".11"/>
+                <rect x="132" y="18" width="76" height="110" rx="3" fill="url(#j4a)" stroke="#6b4026" stroke-width="2"/>
+                <path d="M148,26 V122 M164,24 V122 M180,26 V122" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".28"/>
+                <rect x="138" y="64" width="58" height="24" rx="2" fill="#5b3320" opacity=".62"/>
+                <g class="piece-move piece-move--x2">
+                  <rect x="150" y="68" width="34" height="16" rx="2" fill="url(#j4c)" stroke="#5b3320" stroke-width="1.6"/>
+                  <path d="M24,64 H106 L124,46 H150 V106 H124 L106,88 H24 Z" fill="url(#j4b)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M34,72 H100 M30,81 H100" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".33"/>
+                  <path d="M106,64 L124,46 M106,88 L124,106" fill="none" stroke="#a8322d" stroke-width="1.7" opacity=".62"/>
+                </g>
+                <circle cx="151" cy="76" r="2.8" fill="#a8322d" opacity=".8"/>
+              </svg>
+            </div>
+            <h4>格肩榫</h4>
+            <p>横材与竖材相交处做成「格肩」，肩部斜切，既保证接缝严密，又避免木材端面外露而吸湿开裂。</p>
+            <span class="tag">防裂</span>
+          </article>
+
+          <article class="joint reveal reveal--d1">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j5a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#edc792"/><stop offset="1" stop-color="#d0985f"/></linearGradient>
+                  <linearGradient id="j5b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbdcaa"/><stop offset="1" stop-color="#e5ba82"/></linearGradient>
+                  <linearGradient id="j5c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0523c"/><stop offset="1" stop-color="#8a2d25"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="116" rx="124" ry="8" fill="#7a4a24" opacity=".1"/>
+                <path d="M24,104 Q84,38 160,64" fill="none" stroke="url(#j5a)" stroke-width="26" stroke-linecap="round"/>
+                <path d="M27,98 Q86,36 158,59" fill="none" stroke="#fff3db" stroke-width="1.6" stroke-linecap="round" opacity=".4"/>
+                <path d="M45,94 Q92,50 150,66" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".3"/>
+                <path d="M160,64 Q232,90 298,44" fill="none" stroke="url(#j5b)" stroke-width="26" stroke-linecap="round"/>
+                <path d="M162,59 Q228,84 294,40" fill="none" stroke="#fff8ea" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+                <path d="M176,72 Q234,90 288,56" fill="none" stroke="#8a5a32" stroke-width="1" opacity=".3"/>
+                <g transform="translate(160 62) rotate(19)">
+                  <path d="M-22,-13 H10 L22,-4 V13 H-10 L-22,4 Z" fill="#c18a55" stroke="#6b4026" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M-18,-6 H6" fill="none" stroke="#fff3db" stroke-width="1" opacity=".35"/>
+                  <g class="piece-move piece-move--pin">
+                    <rect x="-5" y="-20" width="10" height="40" rx="3" fill="url(#j5c)" stroke="#5a2a1b" stroke-width="1.4"/>
+                    <line x1="-2" y1="-16" x2="-2" y2="16" stroke="#ffd2b0" stroke-width="1" opacity=".45"/>
+                    <circle cx="0" cy="-17" r="1.6" fill="#ffe7c2" opacity=".7"/>
+                  </g>
+                </g>
+                <path d="M190,20 Q175,26 171,39" fill="none" stroke="#a8322d" stroke-width="1.6" stroke-dasharray="3 3"/>
+                <path d="M168,36 L175,46 L180,35 Z" fill="#a8322d"/>
+              </svg>
+            </div>
+            <h4>楔钉榫</h4>
+            <p>两段弧形构件对接，以燕尾形榫舌互扣，再从侧面打入楔钉锁死，用于圈椅的月牙扶手等圆弧部件。</p>
+            <span class="tag">锁定圆弧</span>
+          </article>
+
+          <article class="joint reveal reveal--d2">
+            <div class="joint__art" aria-hidden="true">
+              <svg viewBox="0 0 320 140" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="j6a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0ac73"/><stop offset="1" stop-color="#c58d56"/></linearGradient>
+                  <linearGradient id="j6b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8dfb6"/><stop offset="1" stop-color="#e8c08c"/></linearGradient>
+                </defs>
+                <ellipse cx="160" cy="126" rx="126" ry="7" fill="#7a4a24" opacity=".1"/>
+                <rect x="36" y="90" width="248" height="32" rx="4" fill="url(#j6a)" stroke="#6b4026" stroke-width="2"/>
+                <path d="M48,98 H108 M210,98 H272" fill="none" stroke="#fff3db" stroke-width="1.1" opacity=".32"/>
+                <path d="M144,90 H176 L202,114 H118 Z" fill="#5b3320" opacity=".82"/>
+                <path d="M146,92 L124,111" fill="none" stroke="#fff3db" stroke-width="1" opacity=".18"/>
+                <g class="piece-move piece-move--x2">
+                  <path d="M88,28 H238 Q246,28 246,36 V50 Q246,58 238,58 H178 L198,80 H122 L142,58 H88 Q80,58 80,50 V36 Q80,28 88,28 Z" fill="url(#j6b)" stroke="#6b4026" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M94,38 H232" fill="none" stroke="#fff3db" stroke-width="1.2" opacity=".5"/>
+                  <path d="M96,48 H132 M190,48 H228" fill="none" stroke="#8a5a32" stroke-width="1.1" opacity=".32"/>
+                  <path d="M148,62 L132,76 M172,62 L186,76" fill="none" stroke="#a8322d" stroke-width="1.5" opacity=".48"/>
+                </g>
+                <path d="M248,40 C288,50 282,80 234,88" fill="none" stroke="#a8322d" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <path d="M233,88 L245,81 L246,92 Z" fill="#a8322d"/>
+              </svg>
+            </div>
+            <h4>走马销</h4>
+            <p>榫头一侧宽一侧窄，推入后横向错位即被卡住，可拆可装，常用于需要运输、拆装的屏风与围子床。</p>
+            <span class="tag">可拆装</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 营造七步 ==================== -->
+    <section class="section section--paper2" aria-labelledby="steps-title">
+      <div class="wrap split split--reverse">
+        <figure class="split__media figure reveal">
+          <img src="images/stone.jpg" alt="台基、踏跺与柱础" width="1280" height="853" loading="lazy">
+          <figcaption>台基与踏跺：建筑从地面开始的第一步（实景示意）</figcaption>
+        </figure>
+
+        <div class="split__text">
+          <div class="sec-head">
+            <span class="sec-num">04 · 工序</span>
+            <h2 id="steps-title">从相地到覆瓦：营造七步</h2>
+          </div>
+          <p>传统营造把设计与施工合成一体，匠师既是绘图者，也是现场指挥者。下面七步是最概括的工序顺序。</p>
+
+          <ol class="steps">
+            <li><b>相地</b>：察看地势、水脉与朝向，定基址与轴线。</li>
+            <li><b>筑基</b>：夯土、砌筑台基，安柱础，定「平」与「正」。</li>
+            <li><b>立柱</b>：按间架立檐柱、金柱，柱身略作侧脚。</li>
+            <li><b>上梁</b>：架梁栿、穿斗枋，构架合拢（上梁为重要仪式）。</li>
+            <li><b>铺作</b>：叠斗拱，出挑承檐，宋称「铺作」，清称「斗科」。</li>
+            <li><b>架椽</b>：布椽、铺望板，按举折做出屋面曲线。</li>
+            <li><b>瓦作</b>：苫背、铺瓦、垒脊、安脊兽，最后做油饰彩画。</li>
+          </ol>
+
+          <p class="meta">注：不同地域与时代的工序细节差异很大，此处取官式做法的主线。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 术语表 ==================== -->
+    <section class="section" aria-labelledby="term-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">05 · 术语</span>
+          <h2 id="term-title">读懂营造术语</h2>
+          <p class="sec-sub">下表收录本站出现的核心术语，释义取通行表述，出处标注文献来源。</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table>
+            <caption>中国古建筑木作核心术语对照（部分）</caption>
+            <thead>
+              <tr>
+                <th scope="col">术语</th>
+                <th scope="col">释义</th>
+                <th scope="col">出处 / 时代</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>材分</td>
+                <td>以「材」的高宽作为模数，材分八等，构件尺寸皆以材份折算。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>铺作</td>
+                <td>斗拱层的总称，一朵斗拱称一朵铺作，按出挑层数称五铺作、七铺作等。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>栌斗</td>
+                <td>坐在柱头之上、承托上部拱昂的大斗，是一朵斗拱的底座。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>下昂</td>
+                <td>斜向下伸出的构件，借杠杆作用挑起檐部荷载，使出檐更深。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>举折</td>
+                <td>屋面自檐口至屋脊逐段加陡的做法，形成凹曲线；清代称「举架」。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>侧脚</td>
+                <td>檐柱柱脚向外微撇、柱首向内微收，使构架重心内聚而稳定。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>生起</td>
+                <td>同一列柱子由当心间向两端逐间加高，令檐口呈缓和曲线。</td>
+                <td>《营造法式》· 宋</td>
+              </tr>
+              <tr>
+                <td>减柱造</td>
+                <td>减省室内部分内柱以扩大使用空间，元代建筑中较为常见。</td>
+                <td>建筑史术语</td>
+              </tr>
+              <tr>
+                <td>斗口</td>
+                <td>清代以斗口宽度为模数，规定各类构件的尺寸等级。</td>
+                <td>《工程做法则例》· 清</td>
+              </tr>
+              <tr>
+                <td>须弥座</td>
+                <td>由佛座演变而来的台基形式，多用于重要殿宇与塔幢之下。</td>
+                <td>建筑史术语</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 音频 ==================== -->
+    <section class="section section--tight" aria-labelledby="sound-title">
+      <div class="wrap">
+        <h2 id="sound-title" class="sr-only">配乐试听</h2>
+        <div class="listen reveal">
+          <div class="listen__label">
+            <button class="play-toggle" type="button" id="play-second" aria-pressed="false" aria-label="播放第二段配乐">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 1.5v13l11-6.5z" />
+              </svg>
+            </button>
+            <div>
+              <strong>斧凿与尺规</strong>
+              <small>另一段古风配乐，适合边看术语表边听</small>
+            </div>
+          </div>
+          <span class="listen__wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <audio id="bgm2" src="audio/music2.mp3" preload="none" controls loop></audio>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand__seal" aria-hidden="true">木<br>说</span>
+          <span class="brand__text">
+            <span class="brand__cn">木说</span>
+            <span class="brand__en">Chinese Timber Architecture</span>
+          </span>
+        </div>
+        <p>以「一榫一卯」为线索，用图解、实景与短片，把中国古建筑的营造逻辑讲清楚，供传统文化教学与推广使用。</p>
+        <p class="meta" style="color:rgba(246,239,225,.45);margin-top:10px">最近更新：2026 年 12 月</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="页脚导航">
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="structure.html">木构之骨</a></li>
+          <li><a href="roof.html">屋顶之韵</a></li>
+          <li><a href="timeline.html">营造千年</a></li>
+          <li><a href="visit.html">参观 · 留言</a></li>
+          <li><a href="jiangjie.html">讲解视频</a></li>
+          <li><a href="visit.html#sources">素材来源</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>制作与联系</h3>
+        <ul style="list-style:none">
+          <li><span class="k">制作人员</span><span>YG · 内容策划 / 视觉设计 / 前端实现</span></li>
+          <li><span class="k">指导教师</span><span>[待填写]</span></li>
+          <li><span class="k">班级</span><span>2026计算机科学与技术17班(专升本)</span></li>
+          <li><span class="k">邮箱</span><a href="mailto:mushuo@example.com">mushuo@example.com</a></li>
+          <li><span class="k">电话</span><a href="tel:+8613800000000">138-0000-0000</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <small>© <span id="copy-year">2026</span> 木说 · 中国古建筑营造志 · 保留所有权利</small>
+      <small>图片与视听素材取自 Pixabay / Mixkit 免费授权 · 图解与纹样为本站原创绘制 · 仅作教学演示</small>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" id="to-top" aria-label="返回页面顶部">
+    <svg viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M8 1 1 9h4v6h6V9h4z" />
+    </svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>

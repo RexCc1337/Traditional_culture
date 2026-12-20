@@ -1,0 +1,8 @@
+# WorkBuddy 内部项目数据（不需要提交到仓库）
+.workbuddy/
+
+# 编辑器与系统文件
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
